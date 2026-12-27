@@ -107,7 +107,8 @@ const CHANNELS = [
   { id: 'ml_premium', name: 'Mercado Livre Premium', pct: 0.17, fixedBelow79: 6.0 },
   { id: 'amazon', name: 'Amazon', pct: 0.15, fixedBelow79: 0 },
   { id: 'shopee', name: 'Shopee', pct: 0.14, fixedBelow79: 4.0 },
-  { id: 'tiktok', name: 'TikTok Shop', pct: 0.10, fixedBelow79: 2.0 }
+  { id: 'tiktok', name: 'TikTok Shop', pct: 0.10, fixedBelow79: 2.0 },
+  { id: 'magalu', name: 'Magalu', pct: 0.16, fixedBelow79: 5.0 }
 ];
 let activeChannelId = 'ml_classic';
 let optimalPriceCache = 229;
@@ -154,8 +155,8 @@ function setLanguage(lang) {
   const cvPath = lang === 'en' ? 'assets/CV_Gabriel_Caldeira_EN.pdf' : 'assets/CV_Gabriel_Caldeira_PT.pdf';
   document.getElementById('heroCvLink').href = cvPath;
   const waMsg = lang === 'en'
-    ? 'Hi%20Gabriel%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20an%20opportunity.'
-    : 'Ol%C3%A1%20Gabriel%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade.';
+    ? 'Hi%20Gabriel%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect.'
+    : 'Ol%C3%A1%20Gabriel%2C%20vi%20seu%20portf%C3%B3lio%20e%20gostaria%20de%20conversar.';
   const waUrl = `https://wa.me/5517991528117?text=${waMsg}`;
   document.getElementById('heroWaLink').href = waUrl;
   document.getElementById('ctaWaLink').href = waUrl;
@@ -272,7 +273,7 @@ function renderElasticity(ch, price, cmv, freight, taxPct, adsPct, vol, elast) {
   const svg = document.getElementById('svg-elasticity');
   const pts = [];
   let best = { p: price, profit: -Infinity };
-  for (let i = -5; i <= 5; i++) {
+  for (let i = -8; i <= 8; i++) {
     const p = Math.max(15, Math.round(price * (1 + i * 0.05)));
     const adjVol = Math.max(1, vol * Math.pow(p / price, elast));
     const r = calcChannel(ch, p, cmv, freight, taxPct, adsPct, adjVol);
@@ -292,7 +293,7 @@ function renderElasticity(ch, price, cmv, freight, taxPct, adsPct, vol, elast) {
   });
   const pathD = coords.map((c, idx) => `${idx === 0 ? 'M' : 'L'}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
   const zeroY = 148 - ((0 - minP) / span) * 118;
-  const curPt = coords[5];
+  const curPt = coords[8];
   const bestPt = coords.reduce((a, b) => (b.profit > a.profit ? b : a), coords[0]);
 
   svg.innerHTML = `
@@ -431,10 +432,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // FinOps presets & inputs
   const PRESETS = {
-    sweet: { price: 229, cmv: 82, freight: 21.5, tax: 10, ads: 6, vol: 320, elast: -1.4 },
-    cpg: { price: 59.9, cmv: 22, freight: 14, tax: 10, ads: 8, vol: 950, elast: -1.8 },
-    high: { price: 349, cmv: 135, freight: 26, tax: 12, ads: 5, vol: 180, elast: -1.1 },
-    war: { price: 149, cmv: 82, freight: 21.5, tax: 10, ads: 10, vol: 400, elast: -2.1 }
+    sweet: { price: 229, cmv: 82, freight: 21.5, tax: 10, ads: 6, vol: 320, elast: -2.7 },
+    cpg: { price: 59.9, cmv: 22, freight: 14, tax: 10, ads: 8, vol: 950, elast: -2.4 },
+    high: { price: 349, cmv: 135, freight: 26, tax: 12, ads: 5, vol: 180, elast: -2.2 },
+    war: { price: 149, cmv: 82, freight: 21.5, tax: 10, ads: 10, vol: 400, elast: -2.7 }
   };
   document.querySelectorAll('.preset-btn').forEach(btn => {
     btn.addEventListener('click', () => {
