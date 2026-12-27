@@ -2,11 +2,11 @@ const I18N = {
   pt: {
     'nav.cases': 'Cases', 'nav.lab': 'Laboratório', 'nav.trajectory': 'Trajetória', 'nav.skills': 'Stack', 'nav.contact': 'Contato',
     'nav.downloadCv': 'Baixar CV',
-    'hero.badge': 'Disponível para oportunidades · Remoto & Híbrido',
+    'hero.badge': 'Engenharia Comercial · Pricing, BI & Automação',
     'hero.title': 'Operações Digitais, <span class="accent">Pricing, BI & Automação com IA</span> orientados a margem.',
     'hero.sub': 'Engenheiro Químico (UFSCar, CREA-SP ativo) e MBA em Gestão de Projetos (USP/ESALQ). Atuação na The Duracell Company unindo Power BI (DAX/ETL), Python, SQL e gestão de marketplaces para transformar dados em lucro líquido e eficiência operacional.',
     'hero.ctaLab': 'Testar Laboratório Interativo', 'hero.ctaCv': 'Baixar CV (PDF)',
-    'kpi.1': 'Expansão de receita digital (2024 e 2025 · Duracell)',
+    'kpi.1': 'Modelagem de margem, elasticidade e Buy Box em tempo real',
     'kpi.2': 'Margem média sustentada (Gráfica Ouro e Prata)',
     'kpi.3': 'Operação & Pricing (ML, Amazon, Shopee, TikTok, Magalu)',
     'kpi.4': 'Eng. Química (CREA-SP) + MBA Gestão de Projetos',
@@ -17,7 +17,7 @@ const I18N = {
     'case2.tag': 'E-commerce & MCP', 'case2.title': 'Servidor MCP Mercado Livre & Motor FinOps',
     'case2.desc': 'Integração nativa via Model Context Protocol para auditoria de tarifas, cálculo de margem de contribuição real por faixa de preço e posicionamento no algoritmo Cassini sem planilhas manuais.',
     'case3.tag': 'BI & Pricing', 'case3.title': 'Inteligência Comercial & Conciliação Multicanal',
-    'case3.desc': 'Modelagem em Power BI (DAX/Power Query) e scripts Python de conciliação de preços, estoques e faturamento, suportando expansão de receita acima de +20% (2024) e >50% (2025) na Duracell.',
+    'case3.desc': 'Modelagem em Power BI (DAX/Power Query) e scripts Python de conciliação de preços, estoques e faturamento para governança de margem, ruptura zero e competitividade multicanal.',
     'case4.tag': 'Automação & IA', 'case4.title': 'Orquestração Multi-Agente & Auditoria Determinística',
     'case4.desc': 'Pipelines idempotentes em Python, SQLite/PostgreSQL e n8n com validação automatizada de dados, geração de relatórios executivos e travas anti-alucinação sem intervenção manual.',
     'lab.eyebrow': 'Proof-of-Work Interativo', 'lab.title': 'Laboratório FinOps & BI',
@@ -38,7 +38,7 @@ const I18N = {
     'exp1.role': 'Supervisor de Operações Digitais, Pricing & Inteligência de Dados', 'exp1.period': '11/2023 – Atual',
     'exp1.b1': 'Dashboards executivos em Power BI (DAX / ETL / Power Query) e Excel VBA para sell-out, margem de contribuição, curva ABC e estoque.',
     'exp1.b2': 'Scripts em Python para conciliação automatizada de preços, estoques e faturamento entre marketplaces e Supply Chain/Finanças.',
-    'exp1.b3': 'Análises de elasticidade, monitoramento de Buy Box e priorização de portfólio (ML, Amazon, Shopee, TikTok Shop, Magalu), suportando expansão de receita de +20% (2024) e >50% (2025).',
+    'exp1.b3': 'Análises de elasticidade, monitoramento de Buy Box e priorização de portfólio (ML, Amazon, Shopee, TikTok Shop, Magalu) com foco em margem líquida e crescimento sustentável.',
     'exp2.role': 'Líder de Projetos / Análise de Processos', 'exp2.b1': 'Diagnóstico e mapeamento de processos (BPMN), levantamento de requisitos e gestão Scrum/Kanban em 4+ projetos de digitalização e automação B2B.',
     'exp3.role': 'Operações, Controle de Produção & E-commerce', 'exp3.b1': 'Implantação de canais digitais (e-commerce próprio + Mercado Livre), modelagem de custos/margem por SKU e KPIs de produção sustentando 48%+ de margem média.',
     'edu.badge1': 'Pós-Graduação', 'edu1.deg': 'MBA em Gestão de Projetos (Em andamento)', 'edu.badge2': 'Graduação', 'edu2.deg': 'Bacharelado em Engenharia Química',
@@ -46,17 +46,17 @@ const I18N = {
     'sk1.title': 'Dados, BI & Automação', 'sk2.title': 'E-commerce & Pricing', 'sk3.title': 'Gestão & Processos',
     'langs.title': 'Idiomas:', 'langs.pt': 'Português (Nativo)', 'langs.en': 'Inglês Fluente (TOEFL ITP)', 'langs.es': 'Espanhol Avançado', 'langs.de': 'Alemão Básico',
     'cta.title': 'Vamos conversar sobre resultados e arquitetura?',
-    'cta.desc': 'Disponível para posições em Operações Digitais, Pricing, Business Intelligence, Dados e Automação com IA (Remoto ou Híbrido).',
+    'cta.desc': 'Aberto a conexões e projetos em Operações Digitais, Pricing, Business Intelligence, Dados e Automação com IA.',
     'cta.cvPt': 'Baixar CV PT-BR (PDF)', 'cta.cvEn': 'Download Resume EN (PDF)', 'cta.copyEmail': 'Copiar E-mail'
   },
   en: {
     'nav.cases': 'Case Studies', 'nav.lab': 'Interactive Lab', 'nav.trajectory': 'Experience', 'nav.skills': 'Stack', 'nav.contact': 'Contact',
     'nav.downloadCv': 'Download CV',
-    'hero.badge': 'Open to opportunities · Remote & Hybrid',
+    'hero.badge': 'Commercial Engineering · Pricing, BI & Automation',
     'hero.title': 'Digital Operations, <span class="accent">Pricing, BI & AI Automation</span> built for margin.',
     'hero.sub': 'Chemical Engineer (UFSCar, active CREA-SP) and Project Management MBA candidate (USP/ESALQ). Experience at The Duracell Company combining Power BI (DAX/ETL), Python, SQL, and marketplace operations to turn data into net profit.',
     'hero.ctaLab': 'Launch Interactive Lab', 'hero.ctaCv': 'Download Resume (PDF)',
-    'kpi.1': 'Digital channel revenue growth (2024 & 2025 · Duracell)',
+    'kpi.1': 'Real-time margin, elasticity & Buy Box modeling',
     'kpi.2': 'Average contribution margin sustained (Gráfica Ouro e Prata)',
     'kpi.3': 'Operations & Pricing (ML, Amazon, Shopee, TikTok, Magalu)',
     'kpi.4': 'Chemical Engineering (UFSCar) + Project Mgmt MBA (USP)',
@@ -67,7 +67,7 @@ const I18N = {
     'case2.tag': 'E-commerce & MCP', 'case2.title': 'Mercado Libre MCP Server & FinOps Engine',
     'case2.desc': 'Native Model Context Protocol integration for fee auditing, real contribution margin modeling by price tier, and Cassini ranking optimization without manual spreadsheets.',
     'case3.tag': 'BI & Pricing', 'case3.title': 'Commercial Intelligence & Omnichannel Reconciliation',
-    'case3.desc': 'Power BI (DAX/Power Query) modeling and Python reconciliation scripts for pricing, inventory, and billing, supporting +20% (2024) and >50% (2025) digital revenue growth at Duracell.',
+    'case3.desc': 'Power BI (DAX/Power Query) modeling and Python reconciliation scripts for pricing, inventory, and billing, driving margin governance and omnichannel competitiveness.',
     'case4.tag': 'Automation & AI', 'case4.title': 'Multi-Agent Orchestration & Deterministic Auditing',
     'case4.desc': 'Idempotent pipelines in Python, SQLite/PostgreSQL, and n8n with automated data validation, executive reporting, and anti-hallucination guardrails.',
     'lab.eyebrow': 'Interactive Proof-of-Work', 'lab.title': 'FinOps & BI Laboratory',
@@ -88,7 +88,7 @@ const I18N = {
     'exp1.role': 'E-commerce & Digital Operations Supervisor', 'exp1.period': '11/2023 – Present',
     'exp1.b1': 'Executive Power BI (DAX / ETL / Power Query) and Excel VBA dashboards tracking sell-out, contribution margin, ABC curve, and stockouts.',
     'exp1.b2': 'Python reconciliation scripts automating pricing, inventory, and billing alignment across marketplaces and Supply Chain/Finance.',
-    'exp1.b3': 'Price elasticity, Buy Box competitiveness, and SKU assortment across ML, Amazon, Shopee, TikTok Shop, and Magalu, supporting +20% (2024) and >50% (2025) revenue growth.',
+    'exp1.b3': 'Price elasticity, Buy Box competitiveness, and SKU assortment across ML, Amazon, Shopee, TikTok Shop, and Magalu focused on net margin and sustainable growth.',
     'exp2.role': 'Project Lead / Product Owner', 'exp2.b1': 'B2B requirements gathering, BPMN process mapping, and Scrum/Kanban delivery across 4+ digitalization and automation projects.',
     'exp3.role': 'Operations & E-commerce Specialist', 'exp3.b1': 'Launched online channels (owned e-commerce + Mercado Libre), SKU unit-economics pricing models, and production KPIs sustaining 48%+ average margin.',
     'edu.badge1': 'Postgraduate', 'edu1.deg': 'MBA in Project Management (In Progress)', 'edu.badge2': 'Undergraduate', 'edu2.deg': 'B.S. in Chemical Engineering',
@@ -96,7 +96,7 @@ const I18N = {
     'sk1.title': 'Data, BI & Automation', 'sk2.title': 'E-commerce & Pricing', 'sk3.title': 'Management & Processes',
     'langs.title': 'Languages:', 'langs.pt': 'Portuguese (Native)', 'langs.en': 'English (Fluent - TOEFL ITP)', 'langs.es': 'Spanish (Advanced)', 'langs.de': 'German (Basic)',
     'cta.title': 'Let’s discuss results and systems architecture.',
-    'cta.desc': 'Open to roles in Digital Operations, Pricing, Business Intelligence, Data Analytics, and AI Automation (Remote or Hybrid).',
+    'cta.desc': 'Open to connecting on Digital Operations, Pricing, Business Intelligence, Data Analytics, and AI Automation.',
     'cta.cvPt': 'Download CV PT-BR (PDF)', 'cta.cvEn': 'Download Resume EN (PDF)', 'cta.copyEmail': 'Copy E-mail'
   }
 };
@@ -434,7 +434,7 @@ document.addEventListener('DOMContentLoaded', () => {
     sweet: { price: 229, cmv: 82, freight: 21.5, tax: 10, ads: 6, vol: 320, elast: -1.4 },
     cpg: { price: 59.9, cmv: 22, freight: 14, tax: 10, ads: 8, vol: 950, elast: -1.8 },
     high: { price: 349, cmv: 135, freight: 26, tax: 12, ads: 5, vol: 180, elast: -1.1 },
-    war: { price: 149, cmv: 78, freight: 22, tax: 12, ads: 10, vol: 400, elast: -2.1 }
+    war: { price: 149, cmv: 82, freight: 21.5, tax: 10, ads: 10, vol: 400, elast: -2.1 }
   };
   document.querySelectorAll('.preset-btn').forEach(btn => {
     btn.addEventListener('click', () => {
