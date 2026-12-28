@@ -290,8 +290,31 @@ function setLanguage(lang) {
     if (I18N[lang][key]) el.innerHTML = I18N[lang][key];
   });
   renderHeroWidget(hwMode);
+  updateAbcSelectLabels();
   updateFinOps();
   renderAbcDashboard();
+}
+
+function updateAbcSelectLabels() {
+  const isEn = currentLang === 'en';
+  const chOpt = document.querySelector('#f-channel option[value="all"]');
+  const catOpt = document.querySelector('#f-cat option[value="all"]');
+  const clsSel = document.getElementById('f-class');
+  const bbSel = document.getElementById('f-buybox');
+  if (chOpt) chOpt.textContent = isEn ? 'Channel: All' : 'Canal: Todos';
+  if (catOpt) catOpt.textContent = isEn ? 'Category: All' : 'Categoria: Todas';
+  if (clsSel) {
+    clsSel.options[0].textContent = isEn ? 'ABC Class: All' : 'Classe ABC: Todas';
+    clsSel.options[1].textContent = isEn ? 'Class A' : 'Classe A';
+    clsSel.options[2].textContent = isEn ? 'Class B' : 'Classe B';
+    clsSel.options[3].textContent = isEn ? 'Class C' : 'Classe C';
+  }
+  if (bbSel) {
+    bbSel.options[0].textContent = isEn ? 'Buy Box: All' : 'Buy Box: Todos';
+    bbSel.options[1].textContent = isEn ? 'Winning' : 'Ganhando';
+    bbSel.options[2].textContent = isEn ? 'At Risk' : 'Em Risco';
+    bbSel.options[3].textContent = isEn ? 'Losing' : 'Perdendo';
+  }
 }
 
 function calcChannel(ch, price, cmv, freight, taxPct, adsPct, vol) {
