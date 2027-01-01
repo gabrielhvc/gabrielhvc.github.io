@@ -706,4 +706,9 @@ document.addEventListener('DOMContentLoaded', () => {
   renderHeroWidget('sweet');
   updateFinOps();
   renderAbcDashboard();
+
+  // Auto-detect English via ?lang=en or browser locale (keeps PT-BR default for Brazil)
+  const urlLang = (new URLSearchParams(window.location.search).get('lang') || '').toLowerCase();
+  const browserLang = (navigator.language || '').toLowerCase();
+  if (urlLang === 'en' || (!urlLang && browserLang.startsWith('en'))) setLanguage('en');
 });
